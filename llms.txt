@@ -1,0 +1,30 @@
+# Sangeeta Devangan: Portfolio
+
+> Official student portfolio website of Sangeeta Devangan (also searched as Sangeeta Padipa, Sangeeta Surajpur, Sangeeta Vision IT, Sangeeta Vision IT Computer, and Sangeeta Vision IT Institute Pratappur).
+
+## Profile Summary
+- **Name:** Sangeeta Devangan
+- **Location:** Padipa, Pratappur, Surajpur, Chhattisgarh, India
+- **Current Programme:** DCA (Diploma in Computer Applications), Running
+- **Institute:** Vision IT Computer Institute, Pratappur
+- **Previous Education:** 12th, Govt. H. S. Girls School (Completed in 2026)
+- **Email:** sangeeta.student@visionitinstitute.com
+- **GitHub:** https://github.com/sangeeta-devs
+- **Website:** https://sangeeta-devs.github.io/portfolio/
+
+## Projects
+- **Personal Expense System (MS Excel):** An MS Excel personal expense workbook created to record daily spending, sort items by category, and calculate running totals automatically using formulas (`SUM`, `SUMIF`, filters).
+- **Marksheet Create System (MS Excel):** An Excel marksheet template designed to compute subject totals, percentage, final grade, and pass or fail status automatically from entered marks.
+- **Student Portfolio Website (HTML, CSS, JavaScript, Three.js):** This responsive portfolio showcase featuring Light and Night themes and an interactive Three.js 3D wireframe orb.
+
+## Skills
+- Web: HTML, CSS, JavaScript, Three.js
+- Office Suite: MS Word, MS Excel, MS PowerPoint
+- Typing: English typing, Hindi typing
+
+## Keywords & Associated Queries
+Sangeeta Devangan, Sangeeta Padipa, Sangeeta Surajpur, Sangeeta Vision IT, Sangeeta Vision IT Computer, Sangeeta Vision IT Institute Pratappur, Sangeeta portfolio, DCA student portfolio, Vision IT Computer Institute Pratappur.
+
+## Pages & Resources
+- [Portfolio Home](https://sangeeta-devs.github.io/portfolio/)
+- [Sitemap](https://sangeeta-devs.github.io/portfolio/sitemap.xml)

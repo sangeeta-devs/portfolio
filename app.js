@@ -3,6 +3,7 @@
 
   /* ---------- 1. Light and Night theme toggle ---------- */
   var themeToggle = document.getElementById('theme-toggle');
+  var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
   function getMode() {
     return document.documentElement.dataset.mode === 'light' ? 'light' : 'dark';
@@ -13,6 +14,10 @@
     try {
       localStorage.setItem('sangeeta-theme', mode);
     } catch (e) {}
+
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute('content', mode === 'light' ? '#f4f5f0' : '#090b10');
+    }
 
     if (themeToggle) {
       var isLight = mode === 'light';
