@@ -10,7 +10,7 @@
 - **Previous Education:** 12th, Govt. H. S. Girls School (Completed in 2026)
 - **Email:** sangeeta.student@visionitinstitute.com
 - **GitHub:** https://github.com/sangeeta-devs
-- **Website:** https://sangeeta-devs.github.io/portfolio/
+- **Website:** https://sangeeta-phi.vercel.app/
 
 ## Projects
 - **Personal Expense System (MS Excel):** An MS Excel personal expense workbook created to record daily spending, sort items by category, and calculate running totals automatically using formulas (`SUM`, `SUMIF`, filters).
@@ -26,5 +26,5 @@
 Sangeeta Devangan, Sangeeta Padipa, Sangeeta Surajpur, Sangeeta Vision IT, Sangeeta Vision IT Computer, Sangeeta Vision IT Institute Pratappur, Sangeeta portfolio, DCA student portfolio, Vision IT Computer Institute Pratappur.
 
 ## Pages & Resources
-- [Portfolio Home](https://sangeeta-devs.github.io/portfolio/)
-- [Sitemap](https://sangeeta-devs.github.io/portfolio/sitemap.xml)
+- [Portfolio Home](https://sangeeta-phi.vercel.app/)
+- [Sitemap](https://sangeeta-phi.vercel.app/sitemap.xml)

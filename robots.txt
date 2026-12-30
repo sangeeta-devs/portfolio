@@ -20,4 +20,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://sangeeta-devs.github.io/portfolio/sitemap.xml
+Sitemap: https://sangeeta-phi.vercel.app/sitemap.xml
